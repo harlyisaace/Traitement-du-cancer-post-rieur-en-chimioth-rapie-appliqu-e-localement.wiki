@@ -58,3 +58,4 @@
 ------------------------------
 - Si nécessaire, chimiothérapie générale pour prévenir les micrométastases
 - Surveillance à long terme
+Harly Isaac Etienne 
