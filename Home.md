@@ -1,4 +1,4 @@
-Welcome to the Traitement-du-cancer-post-rieur-en-chimioth-rapie-appliqu-e-localement wiki!
+Welcome to the Traitement-du-cancer-post-rieur-en-chimiothérapie-appliqu-e-localement wiki!
 
 
 Étape 1 : Sélection du patient
